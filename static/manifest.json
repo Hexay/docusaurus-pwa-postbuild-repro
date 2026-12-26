@@ -1,0 +1,6 @@
+{
+  "name": "PWA postBuild repro",
+  "short_name": "Repro",
+  "start_url": "/",
+  "display": "standalone"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "docusaurus-pwa-postbuild-repro",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "build": "docusaurus build",
+    "check": "node check.js",
+    "repro": "docusaurus build && node check.js"
+  },
+  "dependencies": {
+    "@docusaurus/core": "3.10.2",
+    "@docusaurus/plugin-pwa": "3.10.2",
+    "@docusaurus/preset-classic": "3.10.2",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "engines": {
+    "node": ">=20.0"
+  }
+}
